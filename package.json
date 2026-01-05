@@ -1,0 +1,24 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "A community-maintained collection of reusable design documentation, templates, patterns, and examples that teams can copy, adapt, and contribute to.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manav-ya/Open-Design-Docs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/manav-ya/Open-Design-Docs/issues"
+  },
+  "homepage": "https://github.com/manav-ya/Open-Design-Docs#readme",
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}

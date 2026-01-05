@@ -60,3 +60,42 @@ Maintained by the repository community. Open an issue for questions or proposals
 ---
 
 This README was updated to be more general and adaptable to different organizations and workflows.
+
+---
+
+## Database Provisioning
+
+This repository includes a script to provision a PostgreSQL database with a sample `users` table.
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) installed
+- [PostgreSQL](https://www.postgresql.org/download/) installed and running
+
+### Setup and Execution
+
+1.  **Install Dependencies:**
+    Open your terminal in the project root and run:
+    ```bash
+    npm install
+    ```
+
+2.  **Configure Database Connection:**
+    Open the `provision.js` file and replace the placeholder connection details with your own PostgreSQL credentials:
+    ```javascript
+    const client = new Client({
+      user: 'your_username',
+      host: 'your_host',
+      database: 'your_database',
+      password: 'your_password',
+      port: 5432, // or your port
+    });
+    ```
+
+3.  **Run the Script:**
+    Execute the provisioning script from your terminal:
+    ```bash
+    node provision.js
+    ```
+
+    If successful, you will see messages indicating that the connection was established and the `users` table was created.

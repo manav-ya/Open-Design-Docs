@@ -1,0 +1,3 @@
+## 2024-05-23 - Accessibility for Icon-only Buttons in MDN Exports
+**Learning:** In MDN-exported static HTML sites, common UI elements like the sidebar toggle and backdrop often lack accessibility attributes (aria-label, title). These elements are usually present in the HTML but might be missing from the hydration JSON. When adding labels, avoid redundancy between aria-label and visually-hidden spans to prevent double-announcement in some screen readers.
+**Action:** Always check the sidebar toggle (.sidebar-button) and backdrop (.backdrop) for missing labels. Use surgical Python-based replacements for minified HTML to avoid structural corruption.

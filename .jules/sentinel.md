@@ -1,0 +1,4 @@
+## 2025-05-14 - Handling escaping in automated security patches for JSON hydration blocks
+**Vulnerability:** Reverse tabnabbing via `target="_blank"` missing `rel="noopener noreferrer"`.
+**Learning:** When patching MDN-exported sites, security fixes must be applied to both static HTML and the internal JSON hydration block. Using `re.sub` with a replacement function behaves differently than with a string literal: backslashes in the returned string from a function are treated literally, whereas in a string literal they are interpreted as escape characters. Failure to account for this leads to incorrect escaping in JSON (e.g., triple backslashes), which breaks hydration and creates functional regressions.
+**Prevention:** Always verify patched JSON blocks with `repr()` to ensure correct escaping levels and use Playwright to confirm the DOM state after client-side hydration. Avoid doubling backslashes when using a replacement function in `re.sub`.

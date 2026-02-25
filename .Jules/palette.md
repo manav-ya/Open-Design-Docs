@@ -1,0 +1,3 @@
+## 2025-05-14 - Accessible icon-only buttons in MDN exports
+**Learning:** In MDN-exported sites, icon-only buttons (like `.sidebar-button`) often lack accessibility attributes. While some existing components might inconsistently use both `aria-label` and `<span class="visually-hidden">`, providing both can cause double-announcements in screen readers. Using `aria-label` and `title` (for tooltips) is a cleaner, more robust pattern for this environment that ensures both screen reader support and visual affordance.
+**Action:** Prefer `aria-label` + `title` for icon-only buttons; avoid redundant `.visually-hidden` spans if an `aria-label` is already present.

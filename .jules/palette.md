@@ -1,0 +1,3 @@
+## 2023-10-27 - Sidebar Accessibility in MDN Exports
+**Learning:** In MDN-exported sites, the sidebar toggle usually has the class `.sidebar-button` and the closing overlay has the class `.backdrop`. These elements often lack proper ARIA attributes in the static export. Standard accessibility attributes for the `.sidebar-button` include `aria-label`, `title`, `aria-controls`, and `aria-expanded="false"`. The `.backdrop` should have `aria-label="Close sidebar"`.
+**Action:** Always check for these classes in MDN exports and apply the standard suite of ARIA attributes to ensure the sidebar is usable by screen reader users. Use exact string replacement or surgical regex when patching minified HTML to avoid structural duplication.

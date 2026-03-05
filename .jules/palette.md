@@ -1,0 +1,3 @@
+## 2026-03-05 - Accessibility Optimization for Icon-Only Buttons
+**Learning:** In MDN-exported sites, icon-only buttons (like the sidebar toggle or search button) often use internal `<span class="visually-hidden">` elements for accessibility. However, the established and cleaner pattern for this design system is to use both `aria-label` and `title` attributes on the button element itself. Providing both the attribute and the hidden span can lead to redundant announcements in some screen readers.
+**Action:** When patching icon-only buttons for accessibility, favor `aria-label` and `title` on the button element and remove any internal `visually-hidden` spans to ensure a concise and consistent user experience.

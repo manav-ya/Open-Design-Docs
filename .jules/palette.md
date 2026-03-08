@@ -1,0 +1,3 @@
+## 2025-03-08 - Standardizing Icon-Only Button Accessibility
+**Learning:** In MDN-exported sites (or similar static single-page documentation), icon-only buttons like sidebar toggles often lack `aria-label` or `title` attributes. Furthermore, using both `aria-label` and redundant `<span class="visually-hidden">` can cause double-announcement in some screen readers.
+**Action:** Consistently apply `aria-label` and `title` to icon-only buttons and remove redundant visually-hidden text within them to provide a clean, accessible experience. Always verify that `index.html` is the primary source when no build system or `src/` directory is present.

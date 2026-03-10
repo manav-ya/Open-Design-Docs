@@ -1,0 +1,3 @@
+## 2024-05-15 - Redundant Accessible Names in MDN Exports
+**Learning:** In MDN-exported sites, icon-only buttons like `.main-menu-toggle` often contain both a `title`/`aria-label` and a redundant `<span class="visually-hidden">` element. This causes double-announcement of the button's name in screen readers (e.g., "Open main menu, Open main menu button").
+**Action:** When auditing MDN exports, always check for and remove redundant `visually-hidden` spans if the button already has an accessible name via `aria-label` or `title`. Also, ensure that all interactive elements like `.sidebar-button` and `.backdrop` have explicit accessible names, as they are often missing in these static exports.

@@ -1,0 +1,3 @@
+## 2025-03-12 - [Accessible Icon-Only Buttons Pattern]
+**Learning:** In MDN-exported sites, icon-only buttons like `.sidebar-button` and `.search-button` often rely on internal `<span class="visually-hidden">` elements for labels, but this can lead to double-announcement if `aria-label` and `title` are also present on the parent button. Standardizing on `aria-label` and `title` on the button itself and removing the hidden span provides a cleaner, more accessible experience.
+**Action:** Always prefer applying `aria-label` and `title` directly to the button element and remove redundant `visually-hidden` spans for icon-only controls.

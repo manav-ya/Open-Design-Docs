@@ -1,0 +1,3 @@
+## 2024-03-12 - Icon-only Button Accessibility Pattern
+**Learning:** In MDN-exported sites, icon-only buttons like `.search-button` and `.sidebar-button` often lack accessible names or use redundant `<span class="visually-hidden">` elements. The preferred pattern for maximum compatibility is providing both `aria-label` and `title` attributes on the button itself while removing any internal screen-reader-only text to prevent double-announcement.
+**Action:** Always verify icon-only buttons in the static HTML and hydration blocks of MDN exports. Apply the dual `aria-label`/`title` pattern and surgicaly remove redundant `visually-hidden` spans.

@@ -1,0 +1,4 @@
+## 2026-03-17 - Tabnabbing Prevention in Hydrated MDN Exports
+**Vulnerability:** External links (`target="_blank"`) for 'Web Demystified' and 'Jérémie Patonnier' lacked `rel="noopener noreferrer"`, exposing users to tabnabbing attacks where the destination page could potentially redirect the original tab to a malicious site.
+**Learning:** In MDN-exported sites, content often exists in two places: the static HTML for the initial render and a `#hydration` JSON block for client-side interactivity. Patching only the static HTML is insufficient, as the client-side hydration process will overwrite the secure attributes with the unsecure ones from the JSON payload.
+**Prevention:** Always perform dual-context patching for MDN exports. Ensure that security attributes like `rel="noopener noreferrer"` are injected into both the functional static HTML and the escaped HTML strings within the `#hydration` script block.

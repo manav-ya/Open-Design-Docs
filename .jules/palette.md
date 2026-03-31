@@ -1,0 +1,3 @@
+## 2026-03-31 - [ARIA labels for icon-only buttons in minified MDN exports]
+**Learning:** Icon-only buttons like `.sidebar-button` and `.backdrop` lack descriptive labels for screen readers. Providing `aria-label` and `title` attributes improves both accessibility and visual tooltips without altering the design system. In repositories where `index.html` is the only editable file (despite looking like an artifact), direct patching is the only viable method for these improvements.
+**Action:** Always scan for icon-only buttons and ensure they have both `aria-label` and `title`. Match the existing naming convention (e.g., 'Open main menu') for consistency.

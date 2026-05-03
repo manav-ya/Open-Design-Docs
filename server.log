@@ -1,0 +1,7 @@
+127.0.0.1 - - [03/May/2026 07:41:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/May/2026 07:41:39] code 404, message File not found
+127.0.0.1 - - [03/May/2026 07:41:39] code 404, message File not found
+127.0.0.1 - - [03/May/2026 07:41:39] "GET /static/css/main.d5614840.css HTTP/1.1" 404 -
+127.0.0.1 - - [03/May/2026 07:41:39] "GET /static/js/main.87f0648d.js HTTP/1.1" 404 -
+127.0.0.1 - - [03/May/2026 07:41:39] code 404, message File not found
+127.0.0.1 - - [03/May/2026 07:41:39] "GET /static/js/ga.js HTTP/1.1" 404 -

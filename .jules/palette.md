@@ -1,0 +1,3 @@
+## 2026-05-29 - Accessibility verification in unstyled environments
+**Learning:** In repositories with minified HTML and missing static assets (like CSS), frontend verification via screenshots may show broken layouts (e.g., visible "visually-hidden" elements). In these cases, focus on DOM attribute assertions and structural element counts (H1, nav, article containers) to confirm correctness rather than visual aesthetics.
+**Action:** When working with MDN exports, always verify that security and accessibility attributes persist through both the static HTML and any client-side hydration blocks, and rely on Playwright DOM checks for truth.

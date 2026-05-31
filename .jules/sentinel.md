@@ -1,0 +1,4 @@
+## 2026-05-31 - Tabnabbing via Missing rel="noopener noreferrer"
+**Vulnerability:** Anchor tags with `target="_blank"` lacked `rel="noopener noreferrer"`, exposing users to tabnabbing attacks where the destination page can gain partial control over the original tab.
+**Learning:** In projects where the main entry point is a minified/generated export (like this MDN export), security fixes must be applied to both the static HTML structure and any JSON-encoded HTML within script blocks (e.g., `#hydration`) to ensure the vulnerability doesn't re-appear after client-side hydration.
+**Prevention:** Always verify both static and dynamically injected HTML for security attributes when dealing with pre-rendered or hydrated content. Use automated scans that check both raw tags and escaped strings in JS blocks.

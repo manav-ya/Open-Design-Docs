@@ -1,0 +1,4 @@
+## 2026-06-11 - Escaped HTML in Hydration Blocks
+**Vulnerability:** MDN exports often include a `#hydration` JSON script block containing HTML strings. External links (`target="_blank"`) within these strings are vulnerable to reverse tabnabbing if they lack `rel="noopener noreferrer"`.
+**Learning:** HTML attributes within the `#hydration` block's JSON-encoded strings are single-escaped in this repository's `index.html` (e.g., `target=\"_blank\"`), not double-escaped as might be expected in some JSON contexts. Automated patching must account for both literal and escaped patterns to ensure complete coverage.
+**Prevention:** Always scan both the static HTML shell and the `#hydration` script block for security patterns. Use regex that targets both `target="_blank"` and `target=\"_blank\"` when applying security fixes to MDN exports.

@@ -1,0 +1,1 @@
+## 2026-06-30 - Security Audit and Mitigations, **Vulnerability:** Reverse tabnabbing via `target="_blank"` links and lack of client-side Content Security Policy (CSP)., **Learning:** MDN exports often lack modern security headers and attributes in static snapshots., **Prevention:** Always include `rel="noopener noreferrer"` for external links and implement a restrictive CSP.

@@ -1,0 +1,1 @@
+## 2026-06-30 - Sidebar Accessibility, **Learning:** Icon-only buttons (like sidebar toggles) in MDN exports often lack descriptive ARIA labels., **Action:** Ensure all interactive icon-only elements have appropriate `aria-label` or visually hidden text.

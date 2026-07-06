@@ -1,0 +1,1 @@
+## 2026-06-30 - Sidebar Accessibility, **Learning:** MDN exports include icon-only buttons for sidebar control that lack descriptive ARIA labels, making them inaccessible to screen reader users, **Action:** Always audit minified HTML for 'sidebar-button' and 'backdrop' classes to ensure they have appropriate 'aria-label' attributes.
